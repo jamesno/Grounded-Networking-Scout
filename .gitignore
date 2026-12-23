@@ -1,0 +1,10 @@
+me/
+review/
+events/
+runs/
+data/
+*.zip
+*.docx
+*.pdf
+.env*
+plan.json
