@@ -1,5 +1,7 @@
 # Grounded Networking Scout
 
+[![License Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-076b57.svg)](LICENSE)
+
 [Open the interactive plan](https://jamesno.github.io/Grounded-Networking-Scout/) · [Compare the generic version](https://jamesno.github.io/Grounded-Networking-Scout/#generic)
 
 What would you ask a business intelligence lead after building a Power BI dashboard for warranty defects?
@@ -35,3 +37,9 @@ The public tests validate the exported cards and demonstrate five failure cases 
 These are fictional listings for practice. The public files contain selected excerpts, job titles and source labels. The full résumé, raw event pages, private review tools and personal contact details stay out of this repository. Source labels refer to private records.
 
 Built by James E. Norwood Jr. for the Handshake Grounded Agents mission. [Coach360 project](https://github.com/jamesno/Coach360-AI-Workplace-Coach)
+
+## License and participation
+
+The [Apache-2.0 license](LICENSE) applies to original software contributions released by the maintainer to the extent the maintainer holds the relevant rights. Third-party materials retain their own terms. See [copyright](COPYRIGHT.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+[Contributing](CONTRIBUTING.md) · [Reporting a security issue](SECURITY.md)
